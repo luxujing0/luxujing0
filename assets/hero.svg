@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="陆旭景 — 星河墨境 GitHub Profile">
+  <defs>
+    <!-- Deep Space Obsidian-Indigo Sky -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05070f"/>
+      <stop offset="52%" stop-color="#0b1124"/>
+      <stop offset="100%" stop-color="#111932"/>
+    </linearGradient>
+
+    <!-- Aurora Nebula Clouds -->
+    <radialGradient id="nebCyan" cx="74%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.44"/>
+      <stop offset="46%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebViolet" cx="22%" cy="24%" r="42%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#2dd4bf" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebRose" cx="64%" cy="66%" r="36%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ink-Wash Layered Mountains -->
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0f1f" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#070a14" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Celestial Core Glow -->
+    <radialGradient id="celestial" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.96"/>
+      <stop offset="30%" stop-color="#7dd3fc" stop-opacity="0.68"/>
+      <stop offset="68%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Luminous Mountain Ridge -->
+    <linearGradient id="ridgeGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#38bdf8" stop-opacity="0.62"/>
+      <stop offset="68%" stop-color="#a78bfa" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Border Stroke Gradient -->
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <clipPath id="rounded">
+      <rect width="1200" height="340" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <!-- Sky & Aurora Nebulae -->
+    <rect width="1200" height="340" fill="url(#sky)"/>
+    <rect width="1200" height="340" fill="url(#nebCyan)">
+      <animate attributeName="opacity" values="0.88;1;0.88" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="340" fill="url(#nebViolet)">
+      <animate attributeName="opacity" values="0.9;0.7;0.9" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="340" fill="url(#nebRose)"/>
+
+    <!-- Subtle Sci-Fi Star Chart Grid -->
+    <g stroke="#7dd3fc" stroke-opacity="0.09" stroke-width="1" fill="none">
+      <line x1="0" y1="68" x2="1200" y2="68" stroke-dasharray="3 10"/>
+      <line x1="0" y1="168" x2="1200" y2="168" stroke-dasharray="3 10"/>
+      <line x1="890" y1="0" x2="890" y2="340" stroke-dasharray="3 10"/>
+      <circle cx="890" cy="122" r="145" stroke-opacity="0.07" stroke-dasharray="2 8"/>
+      <circle cx="890" cy="122" r="210" stroke-opacity="0.05" stroke-dasharray="1 10"/>
+    </g>
+
+    <!-- Twinkling Starfield -->
+    <g fill="#ffffff">
+      <circle cx="120" cy="52" r="1.8"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.4s" repeatCount="indefinite"/></circle>
+      <circle cx="225" cy="96" r="1.2" fill="#bae6fd"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="358" cy="40" r="2.0" fill="#e9d5ff"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.9s" repeatCount="indefinite"/></circle>
+      <circle cx="496" cy="76" r="1.4"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="5.1s" repeatCount="indefinite"/></circle>
+      <circle cx="628" cy="44" r="1.7" fill="#99f6e4"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="758" cy="60" r="1.3"><animate attributeName="opacity" values="0.9;0.25;0.9" dur="4.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1018" cy="46" r="2.1" fill="#fde68a"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1116" cy="98" r="1.5" fill="#bae6fd"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.1s" repeatCount="indefinite"/></circle>
+      <circle cx="1076" cy="172" r="1.2"><animate attributeName="opacity" values="0.75;0.2;0.75" dur="3.7s" repeatCount="indefinite"/></circle>
+      <circle cx="420" cy="128" r="1.0" fill="#f9a8d4"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.8s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Orbital Celestial Core -->
+    <g transform="translate(890,122)">
+      <circle r="76" fill="url(#celestial)"/>
+      <circle r="22" fill="#f1f5f9" opacity="0.93"/>
+      <!-- Inner orbit -->
+      <g transform="rotate(-14)">
+        <ellipse rx="112" ry="30" fill="none" stroke="#7dd3fc" stroke-opacity="0.58" stroke-width="1.2"/>
+        <circle r="3.6" fill="#5eead4">
+          <animateMotion dur="14s" repeatCount="indefinite" path="M -112 0 A 112 30 0 1 0 112 0 A 112 30 0 1 0 -112 0"/>
+        </circle>
+      </g>
+      <!-- Outer orbit -->
+      <g transform="rotate(9)">
+        <ellipse rx="162" ry="44" fill="none" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="6 7"/>
+        <circle r="2.6" fill="#f9a8d4">
+          <animateMotion dur="22s" repeatCount="indefinite" path="M 162 0 A 162 44 0 1 1 -162 0 A 162 44 0 1 1 162 0"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Ink-Wash Layered Mountain Silhouettes -->
+    <path d="M0 246 Q175 138 368 214 T780 176 T1060 208 T1200 184 L1200 340 L0 340 Z" fill="url(#mtnFar)"/>
+    <path d="M0 246 Q175 138 368 214 T780 176 T1060 208 T1200 184" fill="none" stroke="url(#ridgeGlow)" stroke-width="1.6"/>
+    <path d="M0 272 Q265 174 520 250 T975 196 T1200 242 L1200 340 L0 340 Z" fill="url(#mtnMid)"/>
+    <path d="M0 306 Q330 222 645 288 T1200 256 L1200 340 L0 340 Z" fill="url(#mtnNear)"/>
+
+    <!-- Subtle Corner HUD Brackets -->
+    <g stroke="#7dd3fc" stroke-opacity="0.5" stroke-width="1.5" fill="none">
+      <path d="M34 52 L34 28 L58 28"/>
+      <path d="M1166 52 L1166 28 L1142 28"/>
+      <path d="M34 288 L34 312 L58 312"/>
+      <path d="M1166 288 L1166 312 L1142 312"/>
+    </g>
+
+    <!-- HUD Telemetry Labels -->
+    <text x="72" y="45" fill="#7dd3fc" opacity="0.78" font-size="13" letter-spacing="2.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">SYS.PROFILE // LUXUJING0 — STARLIGHT INK</text>
+    <text x="1128" y="45" text-anchor="end" fill="#94a3b8" opacity="0.8" font-size="13" letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">RA 20h26m · DEC +09.22°</text>
+
+    <!-- Main Simplified Chinese Name -->
+    <text x="72" y="152" fill="#f8fafc" font-size="56" letter-spacing="9" font-weight="600" font-family="'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif">陆旭景</text>
+
+    <!-- Holographic Vermilion Seal Stamp -->
+    <g transform="translate(292,108)">
+      <rect width="38" height="38" rx="4" fill="#c84b31" opacity="0.94"/>
+      <rect x="3" y="3" width="32" height="32" rx="2" fill="none" stroke="#ffd8cf" stroke-opacity="0.58" stroke-width="1"/>
+      <text x="19" y="26" text-anchor="middle" fill="#fff5f2" font-size="20" font-family="'Songti SC', 'STSong', 'Noto Serif SC', serif">星</text>
+    </g>
+
+    <!-- Subtitle & Poetic Line -->
+    <text x="74" y="192" fill="#cbd5e1" font-size="16" letter-spacing="5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">INK · NEBULA · SCIENCE &amp; AI</text>
+    <text x="74" y="232" fill="#7dd3fc" opacity="0.92" font-size="18" letter-spacing="2" font-family="'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif">「 以代码为墨，在星河中刻写秩序 」</text>
+
+    <!-- Bottom Signal Line -->
+    <text x="74" y="298" fill="#64748b" font-size="12" letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">STATUS: ONLINE · BUILDING SCIENTIFIC &amp; AI TOOLS</text>
+    <text x="1128" y="298" text-anchor="end" fill="#64748b" font-size="12" letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">GITHUB.COM/LUXUJING0</text>
+  </g>
+
+  <!-- Crisp Outer Hairline Frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.5" fill="none" stroke="url(#frameGrad)" stroke-width="1.5"/>
+</svg>
