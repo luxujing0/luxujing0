@@ -1,64 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="ChemReverse 氢语者 — Featured Project">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="ChemReverse 氢语者 — Featured Project">
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1124"/>
-      <stop offset="60%" stop-color="#101830"/>
-      <stop offset="100%" stop-color="#151332"/>
+      <stop offset="0%" stop-color="#090e1c"/>
+      <stop offset="55%" stop-color="#10182d"/>
+      <stop offset="100%" stop-color="#13162b"/>
     </linearGradient>
-    <radialGradient id="glow" cx="86%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#0b1124" stop-opacity="0"/>
+    <radialGradient id="glow" cx="85%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#d6c08a" stop-opacity="0.16"/>
+      <stop offset="52%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090e1c" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.25"/>
+      <stop offset="48%" stop-color="#d6c08a" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.45"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#d6c08a" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#64748b" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.38"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="210" rx="16" fill="url(#cardBg)"/>
-  <rect width="1200" height="210" rx="16" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="15.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.3"/>
+  <rect width="1200" height="220" rx="16" fill="url(#cardBg)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="15.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.3"/>
 
-  <!-- Left Index & Live Dot -->
-  <circle cx="48" cy="40" r="4.5" fill="#5eead4">
-    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="64" y="45" fill="#7dd3fc" font-size="13" letter-spacing="2.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">FEATURED WORK // 01 · LIVE DEMO</text>
-
-  <!-- Project Title -->
-  <text x="44" y="96" fill="#f8fafc" font-size="34" font-weight="600" letter-spacing="1.5" font-family="'Songti SC', 'STSong', Georgia, serif">ChemReverse <tspan fill="#a78bfa" font-size="24" font-weight="400">氢语者</tspan></text>
-
-  <!-- Description -->
-  <text x="44" y="132" fill="#cbd5e1" font-size="16" font-family="system-ui, -apple-system, 'Microsoft YaHei', sans-serif">AI 个性化核磁共振氢谱（¹H NMR）自适应学习与交互解谱平台</text>
-  <text x="44" y="158" fill="#94a3b8" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">RDKit 确定性规则验证 · 量子自旋哈密顿模拟 · 过程级错误诊断 · AI 私人导师</text>
-
-  <!-- Tags -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    <rect x="44" y="174" width="76" height="22" rx="11" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
-    <text x="82" y="189" text-anchor="middle" fill="#bae6fd">Python</text>
-
-    <rect x="130" y="174" width="70" height="22" rx="11" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.4"/>
-    <text x="165" y="189" text-anchor="middle" fill="#ddd6fe">RDKit</text>
-
-    <rect x="210" y="174" width="96" height="22" rx="11" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.38"/>
-    <text x="258" y="189" text-anchor="middle" fill="#99f6e4">PostgreSQL</text>
-
-    <rect x="316" y="174" width="104" height="22" rx="11" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.36"/>
-    <text x="368" y="189" text-anchor="middle" fill="#fbcfe8">1,011 谱图题</text>
+  <!-- Subtle corner ticks -->
+  <g stroke="#d6c08a" stroke-opacity="0.4" stroke-width="1.2" fill="none">
+    <path d="M22 34 L22 20 L36 20"/>
+    <path d="M1178 186 L1178 200 L1164 200"/>
   </g>
 
-  <!-- Stylized ¹H NMR Spectrum Wave Motif (Right Side) -->
-  <g transform="translate(800,32)">
-    <line x1="0" y1="126" x2="352" y2="126" stroke="#334155" stroke-width="1"/>
-    <path d="M 0 126 L 42 126 L 48 118 L 54 126 L 86 126 L 92 78 L 96 126 L 101 52 L 106 126 L 111 80 L 116 126 L 160 126 L 167 98 L 173 126 L 198 126 L 204 28 L 210 126 L 216 92 L 222 126 L 266 126 L 273 66 L 278 126 L 284 44 L 290 126 L 296 72 L 302 126 L 352 126"
+  <!-- Live Indicator -->
+  <circle cx="52" cy="44" r="4.2" fill="#d6c08a">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="68" y="49" fill="#d6c08a" font-size="12.5" letter-spacing="2.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">WORK 01  //  LIVE PLATFORM</text>
+
+  <!-- Title -->
+  <text x="48" y="102" fill="#f6f4ec" font-size="36" font-weight="600" letter-spacing="1.5" font-family="'Songti SC', 'STSong', Georgia, serif">ChemReverse <tspan fill="#d6c08a" font-size="24" font-weight="400" letter-spacing="4">氢语者</tspan></text>
+
+  <!-- Description -->
+  <text x="48" y="138" fill="#dbe4f0" font-size="16" font-family="system-ui, -apple-system, 'Microsoft YaHei', sans-serif">AI 个性化核磁共振氢谱（¹H NMR）自适应学习与交互解谱平台</text>
+  <text x="48" y="164" fill="#94a3b8" font-size="13.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">RDKit 确定性验证 · 量子自旋哈密顿模拟 · 过程级诊断 · AI 私人导师</text>
+
+  <!-- Hairline Tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.8">
+    <rect x="48" y="180" width="76" height="22" rx="11" fill="#7dd3fc" fill-opacity="0.10" stroke="#7dd3fc" stroke-opacity="0.35"/>
+    <text x="86" y="195" text-anchor="middle" fill="#bae6fd">Python</text>
+
+    <rect x="134" y="180" width="68" height="22" rx="11" fill="#d6c08a" fill-opacity="0.10" stroke="#d6c08a" stroke-opacity="0.4"/>
+    <text x="168" y="195" text-anchor="middle" fill="#efe4c6">RDKit</text>
+
+    <rect x="212" y="180" width="96" height="22" rx="11" fill="#5eead4" fill-opacity="0.09" stroke="#5eead4" stroke-opacity="0.32"/>
+    <text x="260" y="195" text-anchor="middle" fill="#99f6e4">PostgreSQL</text>
+
+    <rect x="318" y="180" width="104" height="22" rx="11" fill="#f9a8d4" fill-opacity="0.09" stroke="#f9a8d4" stroke-opacity="0.32"/>
+    <text x="370" y="195" text-anchor="middle" fill="#fbcfe8">1,011 谱图题</text>
+  </g>
+
+  <!-- Stylized ¹H NMR Spectrum (Right Side) -->
+  <g transform="translate(796,36)">
+    <g stroke="#334155" stroke-opacity="0.45" stroke-width="0.8" stroke-dasharray="3 6">
+      <line x1="0" y1="42" x2="356" y2="42"/>
+      <line x1="0" y1="84" x2="356" y2="84"/>
+    </g>
+    <line x1="0" y1="128" x2="356" y2="128" stroke="#64748b" stroke-width="1"/>
+    <path d="M 0 128 L 40 128 L 46 118 L 52 128 L 84 128 L 90 76 L 94 128 L 100 46 L 106 128 L 111 78 L 116 128 L 158 128 L 165 96 L 172 128 L 196 128 L 202 22 L 208 128 L 214 90 L 220 128 L 266 128 L 273 64 L 278 128 L 284 40 L 290 128 L 296 70 L 302 128 L 356 128"
           fill="none" stroke="url(#waveGrad)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="352" y="148" text-anchor="end" fill="#64748b" font-size="11" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">¹H NMR · δ (ppm)</text>
-    <text x="352" y="18" text-anchor="end" fill="#7dd3fc" opacity="0.85" font-size="12" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">chemreverse.onrender.com →</text>
+    <text x="356" y="150" text-anchor="end" fill="#94a3b8" font-size="11" letter-spacing="1.6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">¹H NMR · δ (ppm)</text>
+    <text x="356" y="16" text-anchor="end" fill="#d6c08a" font-size="12" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">chemreverse.onrender.com →</text>
   </g>
 </svg>
