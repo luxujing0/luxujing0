@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Tech Stack: Python, C++, RDKit, PostgreSQL, AI &amp; LLM, Mathematics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#11182c"/>
+      <stop offset="100%" stop-color="#0d1224"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d6c08a" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#d6c08a" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#d6c08a" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.2"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" letter-spacing="2" text-anchor="middle">
+    <g stroke="#334155" stroke-width="1" opacity="0.65">
+      <line x1="200" y1="18" x2="200" y2="46"/>
+      <line x1="400" y1="18" x2="400" y2="46"/>
+      <line x1="600" y1="18" x2="600" y2="46"/>
+      <line x1="800" y1="18" x2="800" y2="46"/>
+      <line x1="1000" y1="18" x2="1000" y2="46"/>
+    </g>
+
+    <circle cx="56" cy="32" r="3.2" fill="#7dd3fc"/>
+    <text x="108" y="37" fill="#efeade">PYTHON</text>
+
+    <circle cx="268" cy="32" r="3.2" fill="#d6c08a"/>
+    <text x="306" y="37" fill="#efeade">C++</text>
+
+    <circle cx="458" cy="32" r="3.2" fill="#5eead4"/>
+    <text x="506" y="37" fill="#efeade">RDKIT</text>
+
+    <circle cx="634" cy="32" r="3.2" fill="#93c5fd"/>
+    <text x="708" y="37" fill="#efeade">POSTGRESQL</text>
+
+    <circle cx="844" cy="32" r="3.2" fill="#f9a8d4"/>
+    <text x="904" y="37" fill="#efeade">AI &amp; LLM</text>
+
+    <circle cx="1054" cy="32" r="3.2" fill="#fde68a"/>
+    <text x="1108" y="37" fill="#efeade">MATH</text>
+  </g>
+</svg>
