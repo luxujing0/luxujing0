@@ -39,9 +39,8 @@
 
   <p><sub><b>◎ &nbsp; 观 测 &nbsp; · &nbsp; T E L E M E T R Y &nbsp; ◎</b></sub></p>
 
-  <img height="156" src="https://github-readme-stats.vercel.app/api?username=luxujing0&show_icons=true&hide_border=false&bg_color=0b1020&border_color=4d463a&border_radius=12&title_color=d6c08a&icon_color=7dd3fc&text_color=e2e8f0&include_all_commits=true" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img height="156" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luxujing0&layout=compact&hide_border=false&bg_color=0b1020&border_color=4d463a&border_radius=12&title_color=d6c08a&text_color=e2e8f0" alt="Top Languages" />
+  <!-- Self-hosted Telemetry Card (no flaky vercel.app dependency) -->
+  <img src="./assets/telemetry.svg" alt="GitHub Telemetry" width="100%" />
 
   <br/><br/>
 
